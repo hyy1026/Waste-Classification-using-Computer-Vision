@@ -71,7 +71,3 @@ Future Work
 * Expand dataset diversity
 * Apply advanced data augmentation
 * Optimize for mobile and edge deployment
-
-
-如果你之后要上传 GitHub，建议还是用 `.md`（README.md 比较好看）
-如果你需要，我可以帮你做一个**更高级（带图 + badge + 排版漂亮）的版本🔥**
